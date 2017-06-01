@@ -27,7 +27,7 @@ OS | Windows 10 / Mac X OS
 <p align = 'center'>
 <br>
 
-  <img src="">
+  [[images/schedule.PNG]]
 
 <br>
 </p>
