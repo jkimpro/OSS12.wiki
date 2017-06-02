@@ -1,8 +1,8 @@
 ## Contents
-* <a href = "#1"> git에서 Commit 방법 </a>
+* <a href = "#1"> Git을 활용한 Commit 과정 </a>
 * <a href = "#2"> Release 태그 넣기</a>
 ***
-## Git에서 Commit 하기 <br>
+## Git을 활용한 Commit 과정 <br>
 <p align ='center'>
 <a name = "1"> </a>
 <br>
