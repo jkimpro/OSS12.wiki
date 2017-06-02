@@ -1,11 +1,19 @@
 ## Git 활용 법
 
-## 1. 프로젝트 진행 마무리 작업
+[[images/capture1.PNG]]
 
-## 2. 보고서 작성 회의
+## Contents
+* <a href = "#1"> git에서 Commit 방법 </a>
+* <a href = "#2"> Branch 이용</a>
+* <a href = "#3"> Release 태그 넣기</a>
+***
+## Git에서 Commit 하기 <br>
+<p align ='center'>
+<a name = "1"> </a>
+<br>
+ ## <strong> ISSUE MENU</strong></p>
+ 
+<br>
 
-## 3. 발표 구성 회의
 
-## 4. 홈페이지 구성
-
-## 5. 최종 프로젝트 제출
+***
