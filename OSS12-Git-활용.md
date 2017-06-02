@@ -32,12 +32,12 @@
 [[images/capture5.png]]
 <p align ='center'> [git commit -a 실행한 모습] </p> 
 <strong>6. git push origin 'branch 이름'을 사용하여 Github에 해당 브런치를 올린다.</strong><br>
-[[images/capture6.PNG]]
+[[images/capture6.png]]
 <p align ='center'> [git push origin 'branch 이름' 실행한 모습] </p> 
 <strong>7. 팀원들에게 SNS로 Github에 올린 브런치에 대해 테스트를 요청한다.</strong><br>
 
 <strong>8. 팀원들이 문제가 없다고 확인 메시지가 들어오면, 개인의 로컬 저장소에서 master 브런치로 merge를 실행한다.</strong><br> 
-[[images/capture7.PNG]]
+[[images/capture7.png]]
 <p align ='center'> [master로 checkout후 merge 실행] </p> 
 <strong>9. git push를 하기전에 마지막으로 한번더 git fetch를 실행한다. </strong><br> 
 <br>
