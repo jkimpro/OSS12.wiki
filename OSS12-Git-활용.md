@@ -7,7 +7,7 @@
 <a name = "1"> </a>
 <br>
 
-우리 팀은 Commit 한 파일을 원격 저장소에 올릴 때 다음과 같은 순서로 Git을 이용하였다.  <br><br>
+> 우리 팀은 Commit 한 파일을 원격 저장소에 올릴 때 다음과 같은 순서로 Git을 이용하였다.  <br><br>
  
 <strong>1. Git bash를 실행하고 git pull 혹은 git fetch + merge를 사용해 원격 저장소와 로컬 저장소 사이의 동기화를 시켜준다.</strong><br>
 <p align ='center'> [[images/capture2.png]]<br>[git fetch를 실행한 모습] </p> 
