@@ -55,7 +55,6 @@
 <p align ='center'>
 <a name = "4"> </a>
 <br>
- ## <strong> Wiki </strong> </p>
 
 > Github 의 Wiki 기능은 프로젝트 수행 중에 발생하는 모든 문서 작업들을 정리하는 공간으로 활용하였다. 대표적으로 매주 마다 한번씩 있는 회의에 대한 회의록을 정리한다거나, 초기에 작성하였던 프로젝트 계획서 등을 Wiki 에 업로드하였다. 처음에는 Wiki 사용법이 매우 미숙할 뿐더러 일반적으로 우리 팀이 문서 작업을 할 때 사용하는 Word 혹은 한글 파일과 같은 형식으로 Wiki 를 사용할 수 있는 것이라 생각하였다. 하지만 기대한것에 비해 Wiki 는 Word 나 한글만큼 편리한 interface 를 보유하고 있지 않았다. <br>
  프로젝트 진행 초반이 지날 무렵쯤 Github 의 전반적인 기능들을 살펴본 결과, Github 의 대부분 문서 작업들은 Markdown 이라는 언어를 기반으로 문서 작업이 이루어진다는 것을 알게되었다. Markdown 언어는 일부 HTML5 를 호환한다는 점도 알게되었고, 사용법도 생각 외로 간편하다는 것을 알게되었다. 이를 활용하여 기존에 업로드 하였던 회의록들과 새로이 작성되는 문서들을 Markdown 언어를 기반으로 새로이 정리하였다. 아래 표는 우리팀이 Markdown 언어로 작성한 Wiki 문서의 예시이다.
@@ -102,6 +101,14 @@
 <br>
 
 > 아래의 캡쳐 이미지와 같이 필요한 이미지가 있으면 해당 Directory 에 이미지를 복사한 후, 곧바로 원격저장소인 Github 로 push 하였다. 대부분은 Wiki 문서 작업은 Github 홈페이지에서 이루어졌으며, 필요에 따라서 (예를들어 여러사람이 동시에 Wiki 를 사용할 경우) Github 상의 Wiki 를 pull 하여 로컬pc에서 작업을 하였다.
+<br>
+
+<p align = 'center'>
+[[images/directory.PNG]]
+<strong> Directory of Wiki </strong>
+</p>
+
+<br>
 
 <br>
 
@@ -112,12 +119,11 @@
 
 <br>
 
+
 ***
 
-## 홈페이지 활용 <a href = 'https://okjcd123.github.io/OSS12/'> CLICK HERE </a>
+## 홈페이지 제작 및 활용 <a href = 'https://okjcd123.github.io/OSS12/'> CLICK HERE </a>
 <a name = "5"> </a>
-
-
 <a href = 'https://html5up.net/'> 홈페이지 디자인 출처 </a>
 
 
