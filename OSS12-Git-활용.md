@@ -10,7 +10,7 @@
 <a name = "1"> </a>
 <br>
 <strong> Commit을 하기 위한 순서 </strong></p>
-우리팀은 다음의 순서대로 Git을 이용하였다.  <br>
+우리 팀은 프로젝트 파일을 수정하거나 새로운 파일을 생성하고 Github에 동기화를 시킬 때, 다음의 순서대로 Git을 이용하였다.  <br>
 1. Git bash를 실행하고 git pull 혹은 git fetch 명령 입력 후에 merge를 사용해 원격저장소와 로컬 저장소 사이의 동기화를 시켜준다.<br>
 2. 새로운 이슈를 처리하거나, 수정하고 싶은 부분이 있다면 git checkout -b 'branch 이름' 를 사용하여 브런치를 생성 후 checkout 한다. <br> 
 3. vi 편집기를 사용해 파일을 수정한다. <br>
