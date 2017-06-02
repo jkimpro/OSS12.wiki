@@ -28,15 +28,21 @@
 <p align ='center'> [프로젝트의 브런치 종류] </p> 
 현재 프로젝트의 존재하는 브런치의 이름들이 보여진다. 테스트 하고 싶은 이름의 브런치를 더블 클릭하거나 오른쪽 마우스를 누르면 checkout을 할 수 있다. 브런치가 checkout 된 상태에서 빌드를 하면, checkout 된 브런치만 테스트가 가능하고 오류가 발생하면 오류목록에 해당하는 오류를 볼 수 있다. 
 
-5. 테스트가 완료되면 추가하거나 개선한 기능에 대해 git commit -a를 사용하여 커밋 메시지를 남긴다.<br>
+<strong>5. 테스트가 완료되면 추가하거나 개선한 기능에 대해 git commit -a를 사용하여 커밋 메시지를 남긴다.</strong><br>
+[[images/capture5.png]]
+<p align ='center'> [git commit -a 실행한 모습] </p> 
+<strong>6. git push origin 'branch 이름'을 사용하여 Github에 해당 브런치를 올린다.</strong><br>
+[[images/capture6.png]]
+<p align ='center'> [git push origin 'branch 이름' 실행한 모습] </p> 
+<strong>7. 팀원들에게 SNS로 Github에 올린 브런치에 대해 테스트를 요청한다.</strong><br>
 
-6. git push origin 'branch 이름'을 사용하여 Github에 해당 브런치를 올린다.<br>
+<strong>8. 팀원들이 문제가 없다고 확인 메시지가 들어오면, 개인의 로컬 저장소에서 master 브런치로 merge를 실행한다.</strong><br> 
+[[images/capture7.png]]
+<p align ='center'> [master로 checkout후 merge 실행] </p> 
+<strong>9. git push를 하기전에 마지막으로 한번더 git fetch를 실행한다. </strong><br> 
+<br>
 
-7. 팀원들에게 SNS로 Github에 올린 브런치에 대해 테스트를 요청한다.<br>
-
-8. 팀원들이 문제가 없다고 확인 메시지가 들어오면, 개인의 로컬 저장소에서 master 브런치로 merge를 실행한다.<br> 
-
-9. 수정한 git push origin master를 사용해 Github에 동기화 시킨다. <br> 
+<strong>10. git push origin master를 사용해 Github에 동기화 시킨다.</strong><br> 
 <br>
 
 
