@@ -1,5 +1,3 @@
-## Git 활용 법
-
 ## Contents
 * <a href = "#1"> git에서 Commit 방법 </a>
 * <a href = "#2"> Release 태그 넣기</a>
