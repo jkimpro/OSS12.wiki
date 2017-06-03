@@ -1,3 +1,3 @@
-made by Team OSS12
+Made by Team OSS12
 <br>
-any information -> <a href = 'https://okjcd123.github.io/OSS12/'>HERE </a>
+more information -> <a href = 'https://okjcd123.github.io/OSS12/'>CLICK HERE </a>
