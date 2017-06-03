@@ -3,7 +3,7 @@
 * <a href = "#2"> Project 활용</a>
 * <a href = "#3"> Tag 활용</a>
 * <a href = "#4"> Wiki + Git 활용</a>
-* <a href = "#5"> 홈페이지 활용</a>
+* <a href = "#5"> 홈페이지 제작 및 활용</a>
 
 ***
 ## Issue 활용 <br>
@@ -121,10 +121,23 @@
 
 
 ***
-
-## 홈페이지 제작 및 활용 <a href = 'https://okjcd123.github.io/OSS12/'> CLICK HERE </a>
 <a name = "5"> </a>
-<a href = 'https://html5up.net/'> 홈페이지 디자인 출처 </a>
+## 홈페이지 제작 및 활용 <a href = 'https://okjcd123.github.io/OSS12/'> CLICK HERE </a>
 
+<p align = 'center'>
+[[images/homepage0.PNG]]
+[홈페이지 제작]
+</p>
+
+&nbsp;&nbsp;수업에서도 배웠듯이 Github에서는 사용자가 직접 홈페이지를 개설할 수 있도록 여러 서비스를 제공하고 있다. 기본적인 홈페이지 디자인도 제공할뿐만 아니라, DNS 제공자만 있다면 홈페이지 ```domain``` 도 사용자 마음대로 설정할 수 있게 하였다. 하지만 우리 팀은 홈페이지를 개설하되 ```domain```을 별도로 바꿀 필요성을 느끼지 못하여 Github 가 제공하는 ```domain```을 사용하기로 하였다.<br>
+ &nbsp;&nbsp; branch 에 따라서 홈페이지 html 파일을 어디에 둘지 설정할 수 있으며, 우리 팀의 경우 master branch 에 html 파일을 두기로 하였다. 우리 팀은 Github 에서 제공하는 디자인을 사용하지 않고 타사이트에서 별도로 홈페이지 디자인을 가져왔다(<a href = 'https://html5up.net/'> 홈페이지 디자인 출처 </a>).
+
+<p align = 'center'>
+[[images/homepage1.PNG]]
+[OSS12 공식 홈페이지]
+</p>
+
+&nbsp;&nbsp; 홈페이지는 총 3페이지로 구성하였으며, 각각 Program 개요, 설치 및 사용법, 라이선스 내용이 포함된다. 일반 사용자들에 프로그램에 대한 간략한 설명과 사용법을 알려주기 위한 목적으로 홈페이지를 개설하는 것이었기 때문에 구체적인 개발 내용은 홈페이지가 아닌 Wiki 에 기록하기로 하였다. 홈페이지를 제작하기 위해선 html 과 css 를 다룰줄 알아야 하기 때문에 이를 사용할줄 아는 팀장, 팀원들이 서로 협의한 후에 제작하였다.<br>
+&nbsp;&nbsp; 홈페이지 제작은 기존 프로젝트 개발과 마찬가지로 로컬pc에서 코드를 수정 및 추가한 후 commit, push 를 통해 Github에 업로드하는 형식으로 이루어졌다. 홈페이지로 활용되는 파일들은 다음과 같다. ```asset images index.html howtouse.html License.html```
 
 ***
