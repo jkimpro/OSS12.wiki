@@ -140,10 +140,10 @@
 <p align = 'center'>
 [[codeImage/image_v2.png]]<br>
 [객체 요소 임의 접근시 at(i)를 사용]<br>
-</p> &nbsp;&nbsp; at(i)를 사용하여 예외 처리를 한다 해도children[i]와 속도 차이는 거의 나지 않는다. 따라서 안정성을 생각하여 children.at(i)을 사용하고 오류 처리까지 해주는 것이 바람직하다.
-
+</p> &nbsp;&nbsp; at(i)를 사용하여 예외 처리를 한다 해도children[i]와 속도 차이는 거의 나지 않는다. 따라서 안정성을 생각하여 children.at(i)을 사용하고 오류 처리까지 해주는 것이 바람직하다.<br>
 <br>
-* <strong> 매크로 상수를 이용하여 프로그램 가독성을 높인다. </strong>
+
+* <strong> 매크로 상수를 이용하여 프로그램 가독성을 높인다. </strong><br>
 <p align = 'center'>
 [[codeImage/image4.PNG]]
 [KEY함수 - 회전 방향 조절]
