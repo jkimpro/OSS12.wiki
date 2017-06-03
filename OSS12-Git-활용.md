@@ -13,7 +13,7 @@
 <br>
 <p align ='center'> [[images/capture2.png]]<br>[git fetch를 실행한 모습] </p> 
 <br>
-<strong>2. 새로운 이슈를 처리하거나 본인이 프로젝트에서 개선하고 싶은 부분이 있다면 먼저 ``` git checkout -b 'branch 이름' ``` 를 사용하여 브런치를 생성 후 checkout 한다.</strong> <br>
+<strong>2. 새로운 이슈를 처리하거나 본인이 프로젝트에서 개선하고 싶은 부분이 있다면 먼저 git checkout -b 'branch 이름' 를 사용하여 브런치를 생성 후 checkout 한다.</strong> <br>
 <p align ='center'> [[images/capture3.png]]<br>[valnameMod 브런치를 생성 후 checkout한 모습] </p> 
 <br>
 <strong>3. vi 편집기를 사용해 개선하고자 하는 코드가 있는 파일을 수정한다.</strong> 
@@ -21,7 +21,7 @@
 <br>
 4. <strong> Visual Studio에서 브런치가 오류없이 실행되는지 테스트를 거친다. </strong> 
 <br><br>
-&nbsp;&nbsp;Git에서는 내 컴퓨터에 존재하는 로컬 저장소가 어떤 브런치의 위킹 디렉토리인지 확인할 방법이 없다. 따라서 자기가 만든 브런치나, 다른 팀원이 Github에 올린 브런치를 테스트하기 위해서는 Git에서 브런치를 테스트를 해야한다. Git bash에서도 GCC 컴파일러를 사용하여 컴파일이 가능하지만, 테스트만은 간편한게 Visual Studio를 활용했다. Viusal Studio에서도 Git을 지원하기 때문에 별도의 어려운 작업 없이 테스트를 할 수 있었다.
+&nbsp;&nbsp;Git에서는 내 컴퓨터에 존재하는 로컬 저장소가 어떤 브런치의 위킹 디렉토리인지 확인할 방법이 없다. 따라서 자기가 만든 브런치나, 다른 팀원이 Github에 올린 브런치를 테스트하기 위해서는 Git에서 브런치를 테스트를 해야한다. Git bash에서도 GCC 컴파일러를 사용하여 컴파일이 가능하지만, 테스트만은 간편한게 Visual Studio를 활용했다. Visual Studio에서도 Git을 지원하기 때문에 별도의 어려운 작업 없이 테스트를 할 수 있었다.
 <p align ='center'>
 <br>
 [[images/capture4_1.PNG]]
@@ -64,7 +64,7 @@
 [master로 checkout후 merge 실행] </p> 
 <strong>9. git push를 하기전에 마지막으로 한번더 git fetch를 실행한다. </strong><br><br>
 
-<strong>10. git push origin master를 사용해 Github에 동기화 시킨다.</strong>
+<strong>10. ```git push origin master```를 사용해 Github에 동기화 시킨다.</strong>
 <p align ='center'>
 <br>[[images/capture8.png]]<br>
 [git push origin master 실행] </p> 
@@ -77,7 +77,7 @@
 <a name = "2"> </a>
 <br> </p> 
 Commit 한 파일에 tag를 붙일 때 다음과 같은 순서로 Git을 이용하였다.  <br><br>
-<strong>1. Commit을 완료하면 ```git tag 'tag 이름'``` 을 사용하여 마지막 커밋에 tag를 붙인다.</strong>
+<strong>1. Commit을 완료하면 git tag 'tag 이름' 을 사용하여 마지막 커밋에 tag를 붙인다.</strong>
 <br>
 <p align ='center'> [[images/capture9.png]]<br>[v2.6 tag를 붙임] </p> 
 <br>
