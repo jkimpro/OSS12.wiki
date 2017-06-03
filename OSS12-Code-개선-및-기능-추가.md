@@ -134,22 +134,23 @@
 <br>
 
 * <strong> Group 클래스의 vector에서 객체 요소에 임의 접근할 때 안정성을 높인다. </strong>
+<br>
 <p align = 'center'>
-[[codeImage/image_v1.png]]
-[KEY함수 - 회전 방향 조절]
+[[codeImage/image_v1.PNG]]<br>
+[객체 요소 임의 접근시 [i]를 사용]<br>
 </p>
-* <strong> 매크로 상수를 이용하여 프로그램 가독성을 높인다. </strong>
-&nbsp;&nbsp; Group 클래스의children vector에서 객체 요소에 임의 접근할 때, 위의 그림처럼 [i]을 써도 되고, at(i)도 사용 가능하다. at(i)는 배열의 범위를 벗어난 인덱스 값을 받게 되면 예외를 날리는 기능을 갖고 있다. 즉, [i] 대신에 at(i)를 사용하면 예외 처리를 할 수 있어 안정성을 높일 수 있다. 다음 그림은 at(i)를 사용하여 예외 처리를 한 코드이다
+&nbsp;&nbsp; Group 클래스의children vector에서 객체 요소에 임의 접근할 때, 위의 그림처럼 [i]을 써도 되고, at(i)도 사용 가능하다. at(i)는 배열의 범위를 벗어난 인덱스 값을 받게 되면 예외를 날리는 기능을 갖고 있다. 즉, [i] 대신에 at(i)를 사용하면 예외 처리를 할 수 있어 안정성을 높일 수 있다. 다음 그림은 at(i)를 사용하여 예외 처리를 한 코드이다.
 <p align = 'center'>
-[[codeImage/image_v2.png]]
-[KEY함수 - 회전 방향 조절]
+[[codeImage/image_v2.png]]<br>
+[객체 요소 임의 접근시 at(i)를 사용]<br>
 </p> &nbsp;&nbsp; at(i)를 사용하여 예외 처리를 한다 해도children[i]와 속도 차이는 거의 나지 않는다. 따라서 안정성을 생각하여 children.at(i)을 사용하고 오류 처리까지 해주는 것이 바람직하다.
 
+<br>
+* <strong> 매크로 상수를 이용하여 프로그램 가독성을 높인다. </strong>
 <p align = 'center'>
 [[codeImage/image4.PNG]]
 [KEY함수 - 회전 방향 조절]
 </p>
-
 &nbsp;&nbsp;프로그램에서 기존에 사용하던 매크로 상수가 있었지만 그 부분에 추가적으로 시계방향, 시계 반대방향을 뜻하는 매크로 상수를 추가하였다. 위의 이미지는 키보드에서 버튼이 떼였을 때 기능을 끄는 함수를 보여준다. 각 키가 어떤 의미를 가지고 있는지 명확하게 알수
  있다.
 
