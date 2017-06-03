@@ -1,13 +1,13 @@
 ## Contents
 * <a href = "#1"> Git을 활용한 Commit 과정 </a>
-* <a href = "#2"> Release 태그 넣기</a>
+* <a href = "#2"> Git을 활용한 태그 넣기 </a>
 ***
 ## Git을 활용한 Commit 과정 <br>
 <p align ='center'>
 <a name = "1"> </a>
 <br> </p> 
 
-우리 팀은 Commit 한 파일을 원격 저장소에 올리는 과정에서 다음과 같은 순서로 Git을 이용하였다.  <br><br>
+Commit 한 파일을 원격 저장소에 올리는 과정에서 다음과 같은 순서로 Git을 이용하였다.  <br><br>
 
 <strong>1. Git bash를 실행하고 git pull 혹은 git fetch + merge를 사용해 원격 저장소와 로컬 저장소 사이의 동기화를 시켜준다.</strong>
 <br>
@@ -72,3 +72,22 @@ Git에서는 내 컴퓨터에 존재하는 로컬 저장소가 어떤 브런치�
 
 
 ***
+## Git을 활용한 태그 넣기 <br>
+<p align ='center'>
+<a name = "2"> </a>
+<br> </p> 
+Commit 한 파일에 tag를 붙일 때 다음과 같은 순서로 Git을 이용하였다.  <br><br>
+<strong>1. Commit을 완료하면 git tag 'tag 이름'을 사용하여 마지막 커밋에 tag를 붙인다.</strong>
+<br>
+<p align ='center'> [[images/capture9.png]]<br>[v2.6 tag를 붙인 모습] </p> 
+<br>
+
+<strong>2. git log --decorate -1 을 커밋에 tag가 제대로 붙었는지 확인해본다. </strong>
+<br>
+<p align ='center'> [[images/capture10.png]]<br>[tag가 제대로 붙었는지 확인하는 모습] </p> 
+<br>
+
+<strong>3. git push origin 'tag 이름' 을 사용하여 원격 저장소에 tag를 동기화 시킨다. </strong>
+<br>
+<p align ='center'> [[images/capture11.png]]<br>[tag를 원격저장소에 동기화하는 모습] </p> 
+<br>
