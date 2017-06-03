@@ -79,15 +79,15 @@ Git에서는 내 컴퓨터에 존재하는 로컬 저장소가 어떤 브런치�
 Commit 한 파일에 tag를 붙일 때 다음과 같은 순서로 Git을 이용하였다.  <br><br>
 <strong>1. Commit을 완료하면 git tag 'tag 이름'을 사용하여 마지막 커밋에 tag를 붙인다.</strong>
 <br>
-<p align ='center'> [[images/capture9.png]]<br>[v2.6 tag를 붙인 모습] </p> 
+<p align ='center'> [[images/capture9.png]]<br>[v2.6 tag를 붙임] </p> 
 <br>
 
 <strong>2. git log --decorate -1 을 커밋에 tag가 제대로 붙었는지 확인해본다. </strong>
 <br>
-<p align ='center'> [[images/capture10.png]]<br>[tag가 제대로 붙었는지 확인하는 모습] </p> 
+<p align ='center'> [[images/capture10.png]]<br>[tag가 제대로 붙었는지 확인] </p> 
 <br>
 
 <strong>3. git push origin 'tag 이름' 을 사용하여 원격 저장소에 tag를 동기화 시킨다. </strong>
 <br>
-<p align ='center'> [[images/capture11.png]]<br>[tag를 원격저장소에 동기화하는 모습] </p> 
+<p align ='center'> [[images/capture11.png]]<br>[tag를 원격저장소에 동기화] </p> 
 <br>
