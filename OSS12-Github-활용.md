@@ -130,7 +130,7 @@
 </p>
 
 &nbsp;&nbsp;수업에서도 배웠듯이 Github에서는 사용자가 직접 홈페이지를 개설할 수 있도록 여러 서비스를 제공하고 있다. 기본적인 홈페이지 디자인도 제공할뿐만 아니라, DNS 제공자만 있다면 홈페이지 ```domain``` 도 사용자 마음대로 설정할 수 있게 하였다. 하지만 우리 팀은 홈페이지를 개설하되 ```domain```을 별도로 바꿀 필요성을 느끼지 못하여 Github 가 제공하는 ```domain```을 사용하기로 하였다.<br>
- &nbsp;&nbsp; branch 에 따라서 홈페이지 html 파일을 어디에 둘지 설정할 수 있으며, 우리 팀의 경우 master branch 에 html 파일을 두기로 하였다. 우리 팀은 Github 에서 제공하는 디자인을 사용하지 않고 타사이트에서 별도로 홈페이지 디자인을 가져왔다(<a href = 'https://html5up.net/'> 홈페이지 디자인 출처 </a>).
+ &nbsp;&nbsp; branch 에 따라서 홈페이지 html 파일을 어디에 둘지 설정할 수 있으며, 우리 팀의 경우 master branch 에 html 파일을 두기로 하였다. 이외에 홈페이지 디자인의 경우 Github 에서 제공하는 템플릿을 사용하지 않고 타사이트 무료로 배포하는 디자인을 별도로 사용하였다(<a href = 'https://html5up.net/'> 홈페이지 디자인 출처 </a>).
 
 <p align = 'center'>
 [[images/homepage1.PNG]]
