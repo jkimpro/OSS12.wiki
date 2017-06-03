@@ -1,5 +1,5 @@
 ## Contents
-* <a href = "#1"> Code 변경 및 추가 계획</a> <br>
+* <a href = "#1"> Code 개선 계획</a> <br>
   1. <a href = "#2"> 코드 내적인 부분</a>
   2. <a href = "#3"> 기능 부분 </a> <br>
 * <a href = "#4"> Code 구현 과정 </a><br>
