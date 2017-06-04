@@ -10,8 +10,13 @@
   
 ***
 
-<a name = "1"> </a>
+<a name = "0"> </a>
 ## Program Flow Chart <br>
+<p align = 'center'>
+[[images/flowchart.png]]
+[Flow Chart]
+
+</p>
 
 ***
 
