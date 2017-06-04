@@ -28,7 +28,7 @@
 <br>
 [Visual Studio에서 볼 수 있는 Git 저장소들] </p> 
 <br>
-&nbsp;&nbsp;먼저 위 그림을 보면, Visual Studio에서 [팀] - [연결]을 누르면 내 컴퓨터에 존재하는 Git 저장소들을 볼 수 있다. 빨간색 네모 박스에 있는 저장소가 현재 프로젝트의 로컬 저장소이다. 
+&nbsp;&nbsp;먼저 위 그림을 보면, Visual Studio에서 [팀] - [연결]을 누르면 내 컴퓨터에 존재하는 Git 저장소들을 볼 수 있다. 빨간색 네모 박스에 있는 저장소가 현재 프로젝트의 로컬 저장소이다.   
 <p align ='center'>
 <br>
 [[images/capture4_2.png]]
