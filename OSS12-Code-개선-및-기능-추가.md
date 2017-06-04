@@ -1,4 +1,6 @@
 ## Contents
+
+* <a href = "#0"> Program Flow Chart</a> <br>
 * <a href = "#1"> Code 개선 계획</a> <br>
   1. <a href = "#2"> 코드 내적인 부분</a>
   2. <a href = "#3"> 기능 부분 </a> <br>
@@ -7,6 +9,12 @@
   2. <a href = "#6"> 기능 부분</a>
   
 ***
+
+<a name = "1"> </a>
+## Program Flow Chart <br>
+
+***
+
 ## Code 변경 및 추가 계획 <br>
 <p align = 'center'>
 <a name = "1"> </a>
