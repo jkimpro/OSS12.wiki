@@ -38,7 +38,7 @@
 | OS | Windows 10 / Mac X OS                                                                                       |
 | :-------: | :-------------------------------------------------------------------------------------------------------:|
 | <strong>개발 툴 </strong> |<strong>Visual Studio 15 / Visual Studio 17 / DevC++</strong>                              |
-| <strong>개발 언어</strong> | <strong>C / C++</strong>                                                                  |
+| <strong>개발 언어</strong> | <strong> C++</strong>                                                                  |
 
 </p>
 
